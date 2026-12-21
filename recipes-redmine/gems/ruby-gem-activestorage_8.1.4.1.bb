@@ -1,4 +1,4 @@
 inherit ruby-gem
 GEM_NAME = "activestorage"
-SRC_URI[sha256sum] = "f4956f3ec9ee63e5e0b332b57c877cb627f82b56f4cc902279310d2aa285c7a8"
+SRC_URI[sha256sum] = "0f4e2f114f3584723a80a2c089aacc6170e765a0b2c385c9782e26ed78f05c66"
 RDEPENDS:${PN} += "ruby-gem-actionpack ruby-gem-activejob ruby-gem-activerecord ruby-gem-activesupport ruby-gem-marcel"

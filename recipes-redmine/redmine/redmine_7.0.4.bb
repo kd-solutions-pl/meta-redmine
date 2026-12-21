@@ -17,7 +17,7 @@ SRC_URI = "https://www.redmine.org/releases/redmine-${PV}.tar.gz \
            file://additional_environment.rb \
            file://strip-gemspec-native-extensions.rb \
            "
-SRC_URI[sha256sum] = "0b6b24c033341a9d7ad52cfcfa7b1bc913c191c7a604f740d863f16249dd3c15"
+SRC_URI[sha256sum] = "0dbe5ecee80f68df2719e4c46f8cc956000c158ef609e56cde408eddeee533a5"
 
 inherit systemd useradd
 
